@@ -10,7 +10,8 @@ types
 # Signing keys and env files - never commit
 *.keystore
 *.jks
-.env*
+.env
+.env.*
 !.env.example
 
 # Source photo for scripts/make-icons.py (kept local; the repo is public)
