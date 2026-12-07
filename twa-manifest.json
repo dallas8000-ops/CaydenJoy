@@ -14,7 +14,7 @@
   "monochromeIconUrl": "https://dallas8000-ops.github.io/CaydenJoy/assets/icons/CaydenJoy.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
-    "path": "./new_release.keystore",
+    "path": "../keys/caydenjoy-release.keystore",
     "alias": "release-key"
   },
   "appVersionName": "1.0.1",
